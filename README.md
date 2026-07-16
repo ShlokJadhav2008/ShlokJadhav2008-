@@ -35,6 +35,6 @@ GitHub
 
 ## Connect With Me
 
-LinkedIn: (Add later)
+LinkedIn: https://www.linkedin.com/in/shlok-jadhav-40118831b 
 
 Portfolio: (Add later)
